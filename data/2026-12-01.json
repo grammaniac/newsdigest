@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-01",
+  "heroSummary": "유럽 극우 세력의 역사적 성장(스페인 복스 역대 최다 득표, 프랑스·독일·이탈리아 극우 세력 확산)과 미국 공화당 중간선거 패배 후 내부 갈등이 오늘의 핵심입니다. 김정은은 트럼프를 거부하고 시진핑과 회담했으며, 이코노미스트는 2027년 중동에서 전쟁은 줄었지만 진정한 평화는 없을 것이라 전망했습니다.",
+  "bigPicture": "서방 민주주의 국가에서 반체제·포퓰리스트 세력이 선거를 통해 집권 가능성을 높이고 있으며, 전문가들은 극우 4개국 연쇄 집권 시 해방 효과가 발생할 수 있다고 경고합니다.",
+  "outlets": [
+    {
+      "name": "New York Times",
+      "tag": "Headlines · World",
+      "stories": [
+        {
+          "lead": "스페인 극우 복스당 역대 최다 득표, 프랑코 사후 최초 극우 연립정부 가능성",
+          "body": "스페인의 극우 정당 복스(Vox)가 이번 선거에서 역대 최다 득표를 기록했습니다. 1975년 프랑코 독재자 사망 이후 처음으로 극우 세력이 연립정부에 참여할 가능성이 열렸습니다."
+        },
+        {
+          "lead": "공화당 중간선거 완패 후 MAGA 노선을 둘러싼 내부 갈등",
+          "body": "트럼프 대통령에게 선거 결과가 강력한 질책(rebuke)으로 작용하면서, 공화당 내에서 MAGA 노선의 미래를 둘러싼 이념 갈등이 고조되고 있습니다."
+        },
+        {
+          "lead": "김정은, 트럼프 접촉 거부하고 시진핑 초청 수락해 중국 방문",
+          "body": "북한 김정은 위원장이 미국 측 접촉 시도를 거부하고 시진핑 주석의 초청을 받아 중국을 방문했습니다. 북·중 관계 강화의 신호로 해석됩니다."
+        },
+        {
+          "lead": "유럽 극우 파도 심층 분석 — 임계질량 도달 위험 경고",
+          "body": "스페인 복스, 프랑스 르펜, 독일 AfD, 이탈리아 멜로니가 모두 선두를 달리는 가운데, 전문가들은 4개국 극우 정부 동시 출범 시 해방 효과가 작동할 수 있다고 경고합니다."
+        },
+        {
+          "lead": "레바논, 전 시리아 화학무기 사령관 바삼 알-하산 체포",
+          "body": "레바논 당국이 전 시리아 화학무기 프로그램 담당 장성 바삼 알-하산을 체포했습니다."
+        },
+        {
+          "lead": "두테르테, 반인도적 범죄 3건 모두 무죄 주장",
+          "body": "전 필리핀 대통령 로드리고 두테르테가 국제형사재판소(ICC)에서 반인도적 범죄 혐의 3건에 대해 무죄를 주장했습니다."
+        },
+        {
+          "lead": "역사학자 테오도르 젤딘 93세로 별세",
+          "body": "독특하고(idiosyncratic) 매력적인 역사 서술로 유명한 영국 역사학자 테오도르 젤딘이 93세를 일기로 타계했습니다."
+        }
+      ]
+    },
+    {
+      "name": "The Economist",
+      "tag": "World in Brief",
+      "stories": [
+        {
+          "lead": "돼지고기 가격, 2020년 이후 최저치 급락",
+          "body": "전반적인 육류 가격 상승 추세에 반하여, 돼지고기 가격이 2020년 이후 최저 수준으로 급락했습니다."
+        },
+        {
+          "lead": "유럽의 테크 창업 인재 미국 유출 문제",
+          "body": "미국 빅테크 기업들이 유럽의 최고 창업자와 유니콘 CEO들을 유인하면서, 유럽의 혁신 생태계가 약화되고 있다는 분석이 나왔습니다."
+        },
+        {
+          "lead": "2027년 중동 전망: 전쟁 감소, 진정한 평화는 없어",
+          "body": "이코노미스트는 2027년 중동 상황을 분석하며, 군사적 충돌은 줄어들겠지만 근본적인 평화는 달성되기 어렵다고 전망했습니다."
+        },
+        {
+          "lead": "아프리카의 뿔 4개국 기근 가능성 경고",
+          "body": "소말리아·에티오피아 등 아프리카의 뿔 지역 4개국에서 심각한 식량 위기와 기근 가능성이 경고되고 있습니다."
+        },
+        {
+          "lead": "유니트리 휴머노이드 로봇 주가 첫 거래일 400% 폭등",
+          "body": "중국 로봇 기업 유니트리(Unitree)의 휴머노이드 로봇 관련주가 첫 거래일에 400% 급등하며 로봇·AI 투자 열풍을 반영했습니다."
+        },
+        {
+          "lead": "오젬픽 혁명 속 마스·스낵 기업 생존 전략",
+          "body": "GLP-1 계열 비만 치료제(오젬픽)의 확산으로 과자·스낵 기업들이 사업 모델 전환 압박을 받고 있습니다."
+        }
+      ]
+    },
+    {
+      "name": "The Athletic",
+      "tag": "Sports",
+      "stories": [
+        {
+          "lead": "NFL 플레이오프 12주차: 8개 팀 거의 확정",
+          "body": "버팔로 빌스, 49ers, 재규어스, 치프스, 뱅갈스, 브롱코스, 베어스, 바이킹스가 플레이오프 거의 확정권. 49ers는 맥 존스 백업 투입으로 20-17 역전승. 디숀 왓슨 무릎 부상."
+        },
+        {
+          "lead": "MLB 계약: 이마나가 쇼타 텍사스 레인저스와 3년 5100만 달러",
+          "body": "이마나가 쇼타가 텍사스 레인저스와 3년 5100만 달러 계약을 맺었습니다. 루이스 아라에스는 뉴욕 양키스와 3년 4500만 달러 계약. 스즈키 세이야는 샌디에이고 파드리스와 계약."
+        },
+        {
+          "lead": "이탈리아 데이비스컵 4연패 달성",
+          "body": "이탈리아 테니스 대표팀이 데이비스컵을 4년 연속 우승하며 왕조를 구축했습니다."
+        }
+      ]
+    },
+    {
+      "name": "All Healthy",
+      "tag": "건강",
+      "stories": [
+        {
+          "lead": "근감소증(sarcopenia), 노화보다 운동 부족이 주범",
+          "body": "새 연구에 따르면 나이에 따른 근육 손실(근감소증)은 노화 자체보다 활동 감소가 더 큰 원인입니다. 꾸준한 근력 운동과 단백질 섭취로 노년에도 근육량 유지가 가능합니다."
+        },
+        {
+          "lead": "BMI는 비만 진단의 불완전한 도구",
+          "body": "4개국 84만 명 이상 대상 연구에서 허리 둘레를 함께 측정하는 방식이 BMI 단독 측정보다 비만과 관련 사망 위험을 더 정확히 예측하는 것으로 나타났습니다."
+        },
+        {
+          "lead": "세포 냉동 보관 산업 부상 — 미래 의료에 투자",
+          "body": "Reservoir, Forever Labs 등 기업들이 면역 세포와 줄기세포를 냉동 보존(cryopreservation)하는 서비스를 출시하고 있습니다. 혈액 줄기세포는 30년 후에도 기능 유지가 확인됐지만, 다른 세포 종류의 미래 활용 가능성은 아직 불확실합니다."
+        },
+        {
+          "lead": "요가 니드라, 불면증 개선에 효과",
+          "body": "인도 연구에서 요가 니드라(yogic sleep) 수련 그룹이 일반 수면 위생 교육 그룹보다 하루 약 1시간 더 많이 수면했습니다. 심장 질환 환자에게도 효과가 나타났습니다."
+        }
+      ]
+    },
+    {
+      "name": "Word Daily",
+      "tag": "News",
+      "stories": [
+        {
+          "lead": "오늘의 단어: oenophile (이노파일)",
+          "body": "명사. 와인 애호가, 와인 감정가. 그리스어 oinos(와인)에서 유래한 19세기 중반 단어. 소믈리에나 와인 양조업자와 달리 순수한 애호가를 뜻합니다. 예문: His extensive knowledge of vineyards and varietals confirmed he was a true oenophile."
+        }
+      ]
+    },
+    {
+      "name": "Word Genius",
+      "tag": "News",
+      "stories": [
+        {
+          "lead": "오늘의 단어: vespertine (베스퍼타인)",
+          "body": "형용사. 저녁에 관련된, 저녁에 활동하는. 라틴어 vesper(저녁 별)에서 유래한 16세기 단어. 발음: VES-par-tine. 주로 박쥐·나방 등 황혼 무렵 활동하는 동물을 묘사할 때 쓰입니다."
+        }
+      ]
+    },
+    {
+      "name": "Word Smarts",
+      "tag": "표현·언어",
+      "stories": [
+        {
+          "lead": "영미 영어 음식 명칭의 차이 — cilantro vs. coriander",
+          "body": "미국에서 cilantro라고 부르는 허브를 영국에서는 coriander라고 합니다. 같은 식재료가 두 나라에서 다른 이름을 갖게 된 언어학적 배경을 소개합니다."
+        },
+        {
+          "lead": "언어 습관 hedging — 애매하게 말하기의 명암",
+          "body": "의도적으로 모호하게 말하는 hedging은 협상이나 외교적 상황에서 유용하지만, 일상 소통에서는 메시지를 흐려 신뢰를 잃을 수 있습니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "oenophile",
+      "pos": "명사",
+      "def": "a connoisseur or lover of wine",
+      "syns": [
+        "connoisseur",
+        "aficionado",
+        "wine lover"
+      ],
+      "src": "Word Daily"
+    },
+    {
+      "w": "vespertine",
+      "pos": "형용사",
+      "def": "relating to, occurring in, or active in the evening",
+      "syns": [
+        "crepuscular",
+        "twilight",
+        "nocturnal"
+      ],
+      "src": "Word Genius"
+    },
+    {
+      "w": "rebuke",
+      "pos": "noun/verb",
+      "def": "a sharp reprimand or expression of sharp disapproval",
+      "syns": [
+        "reprimand",
+        "censure",
+        "admonishment"
+      ],
+      "src": "New York Times"
+    },
+    {
+      "w": "idiosyncratic",
+      "pos": "형용사",
+      "def": "peculiar or individual; characteristic of an idiosyncrasy",
+      "syns": [
+        "eccentric",
+        "peculiar",
+        "singular"
+      ],
+      "src": "New York Times"
+    },
+    {
+      "w": "insurgency",
+      "pos": "명사",
+      "def": "an active revolt or uprising; a movement working against an established authority",
+      "syns": [
+        "uprising",
+        "rebellion",
+        "revolt"
+      ],
+      "src": "New York Times"
+    },
+    {
+      "w": "peculation",
+      "pos": "명사",
+      "def": "embezzlement of public funds or money entrusted to one's care",
+      "syns": [
+        "embezzlement",
+        "misappropriation",
+        "fraud"
+      ],
+      "src": "NYRB"
+    },
+    {
+      "w": "revivification",
+      "pos": "명사",
+      "def": "the act of bringing back to life; restoration or renewal",
+      "syns": [
+        "resurrection",
+        "resurgence",
+        "reanimation"
+      ],
+      "src": "NYRB"
+    },
+    {
+      "w": "exorbitant",
+      "pos": "형용사",
+      "def": "unreasonably high in price or amount; exceeding proper limits",
+      "syns": [
+        "excessive",
+        "extravagant",
+        "inordinate"
+      ],
+      "src": "NYRB"
+    },
+    {
+      "w": "infanticide",
+      "pos": "명사",
+      "def": "the act of killing an infant; one who kills an infant",
+      "syns": [
+        "neonaticide",
+        "filicide"
+      ],
+      "src": "NYRB"
+    },
+    {
+      "w": "hamstrung",
+      "pos": "형용사",
+      "def": "severely restricted in one's ability to act or achieve something",
+      "syns": [
+        "crippled",
+        "paralyzed",
+        "impeded"
+      ],
+      "src": "The Economist"
+    },
+    {
+      "w": "sarcopenia",
+      "pos": "명사",
+      "def": "age-related loss of skeletal muscle mass and strength",
+      "syns": [
+        "muscle atrophy",
+        "muscle wasting"
+      ],
+      "src": "All Healthy"
+    },
+    {
+      "w": "visceral",
+      "pos": "형용사",
+      "def": "relating to the viscera; of or relating to deep inward feelings or abdominal fat deposits",
+      "syns": [
+        "instinctive",
+        "gut-level",
+        "deep-seated"
+      ],
+      "src": "All Healthy"
+    },
+    {
+      "w": "cryopreservation",
+      "pos": "명사",
+      "def": "preservation of biological material at very low temperatures for future use",
+      "syns": [
+        "cryogenics",
+        "cold storage",
+        "biopreservation"
+      ],
+      "src": "All Healthy"
+    },
+    {
+      "w": "aphorism",
+      "pos": "명사",
+      "def": "a pithy observation expressing a general truth; a concise saying",
+      "syns": [
+        "maxim",
+        "adage",
+        "proverb",
+        "axiom"
+      ],
+      "src": "Word Smarts"
+    },
+    {
+      "w": "picaresque",
+      "pos": "형용사",
+      "def": "relating to a style of fiction depicting a roguish protagonist's adventures; roguish",
+      "syns": [
+        "roguish",
+        "adventurous"
+      ],
+      "src": "Word Genius"
+    }
+  ]
+}
