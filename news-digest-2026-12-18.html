@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Morning Brief · 2026-12-18 — 뉴스 & GRE 어휘</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Newsreader:ital@0;1&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #f4f1ea; --bg-soft: #faf8f3; --ink: #1a1714; --ink-soft: #4a443c;
+    --line: #ddd6c8; --paper: #fffdf8; --accent: #9a2b2b; --accent-2: #b8863b;
+    --shadow: 30,25,20; --hero-grad-1: #2a2622; --hero-grad-2: #4a3b2a; --card-back: #1f1c18;
+  }
+  html[data-theme="dark"] {
+    --bg: #121010; --bg-soft: #1a1715; --ink: #ece6db; --ink-soft: #a89f90;
+    --line: #322d27; --paper: #1c1916; --accent: #e0716f; --accent-2: #d9ac5e;
+    --shadow: 0,0,0; --hero-grad-1: #0d0b0a; --hero-grad-2: #2a201a; --card-back: #0d0b0a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font-family: "Noto Sans KR", system-ui, sans-serif; line-height: 1.7;
+    -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    transition: background .5s ease, color .5s ease;
+  }
+  .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+  .js .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1 !important; transform: none !important; } }
+  #progress { position: fixed; top: 0; left: 0; height: 3px; width: 0%; z-index: 100;
+    background: linear-gradient(90deg, var(--accent), var(--accent-2)); transition: width .1s linear; }
+  .topbar { position: fixed; top: 0; left: 0; right: 0; z-index: 90;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 13px clamp(16px, 5vw, 60px); backdrop-filter: blur(12px);
+    background: color-mix(in srgb, var(--bg) 70%, transparent);
+    border-bottom: 1px solid transparent; transition: border-color .4s, background .4s; }
+  .topbar.scrolled { border-bottom-color: var(--line); }
+  .brand { font-family: "Fraunces", serif; font-weight: 600; font-size: 1.05rem; letter-spacing: .5px; }
+  .brand b { color: var(--accent); }
+  .theme-toggle { background: none; border: 1px solid var(--line); color: var(--ink);
+    width: 38px; height: 38px; border-radius: 50%; cursor: pointer; font-size: 1rem;
+    display: grid; place-items: center; transition: transform .4s, border-color .25s; }
+  .theme-toggle:hover { transform: rotate(20deg); border-color: var(--accent); }
+  .hero { min-height: 90vh; display: flex; flex-direction: column; justify-content: center;
+    padding: 110px clamp(20px, 6vw, 80px) 70px; position: relative; overflow: hidden;
+    background:
+      radial-gradient(ellipse 80% 60% at 70% 10%, color-mix(in srgb, var(--accent-2) 22%, transparent), transparent 60%),
+      linear-gradient(160deg, var(--hero-grad-1), var(--hero-grad-2));
+    color: #f4ede0; }
+  .hero::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E"); }
+  .hero-kicker { font-family: "Fraunces", serif; letter-spacing: 4px; text-transform: uppercase; font-size: .8rem; color: var(--accent-2); margin-bottom: 22px; }
+  .hero-date { display: inline-flex; align-items: center; gap: 10px; font-size: .9rem; color: #cbbfa9; margin-bottom: 18px; }
+  .hero-date .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 12px var(--accent-2); animation: pulse 2s infinite; }
+  .hero h1 { font-family: "Noto Serif KR", serif; font-weight: 900; font-size: clamp(2.4rem, 6.5vw, 5rem); line-height: 1.08; letter-spacing: -1px; max-width: 18ch; }
+  .hero h1 .accent { color: var(--accent-2); font-style: italic; font-family: "Fraunces", serif; }
+  .hero-summary { margin-top: 30px; max-width: 62ch; font-size: clamp(1rem, 1.6vw, 1.15rem); line-height: 1.9; color: #ded3c0; font-weight: 300; border-left: 2px solid var(--accent-2); padding-left: 22px; }
+  .hero-stats { margin-top: 44px; display: flex; flex-wrap: wrap; gap: clamp(24px, 5vw, 56px); }
+  .stat .num { font-family: "Fraunces", serif; font-size: 2.4rem; font-weight: 600; color: #fff; line-height: 1; }
+  .stat .lbl { font-size: .78rem; letter-spacing: 1px; text-transform: uppercase; color: #b3a888; margin-top: 6px; }
+  .scroll-cue { position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%); color: #b3a888; font-size: .72rem; letter-spacing: 2px; text-transform: uppercase; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .scroll-cue .line { width: 1px; height: 34px; background: linear-gradient(var(--accent-2), transparent); animation: cue 1.8s infinite; }
+  main { max-width: 1180px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 40px); }
+  .section { padding: 70px 0 10px; }
+  .section-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 36px; flex-wrap: wrap; }
+  .section-head h2 { font-family: "Noto Serif KR", serif; font-weight: 900; font-size: clamp(1.6rem, 3.5vw, 2.4rem); letter-spacing: -.5px; }
+  .section-head .en { font-family: "Fraunces", serif; font-style: italic; color: var(--accent); font-size: clamp(1rem, 2vw, 1.3rem); }
+  .section-head .rule { flex: 1; height: 1px; background: var(--line); min-width: 40px; }
+  .big-picture { font-size: clamp(1.05rem, 2vw, 1.3rem); line-height: 1.95; max-width: 68ch; color: var(--ink-soft); font-family: "Noto Serif KR", serif; }
+  .outlets { display: grid; gap: 26px; }
+  .outlet { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: clamp(22px, 4vw, 36px); position: relative; overflow: hidden; box-shadow: 0 1px 2px rgba(var(--shadow),.04); transition: box-shadow .35s, transform .25s, border-color .35s, background .5s; }
+  .outlet:hover { box-shadow: 0 18px 50px -22px rgba(var(--shadow),.32); transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); }
+  .outlet::before { content: ""; position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: linear-gradient(var(--accent), var(--accent-2)); opacity: .85; }
+  .outlet-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+  .outlet-name { font-family: "Fraunces", serif; font-weight: 600; font-size: 1.32rem; letter-spacing: .2px; }
+  .outlet-tag { font-size: .68rem; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 700; color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); padding: 5px 12px; border-radius: 20px; white-space: nowrap; }
+  .stories { list-style: none; display: grid; gap: 15px; }
+  .story { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: start; }
+  .story .mark { font-family: "Fraunces", serif; font-weight: 600; color: var(--accent-2); font-size: .95rem; line-height: 1.9; }
+  .story p { font-size: .98rem; color: var(--ink-soft); line-height: 1.75; }
+  .story p b { color: var(--ink); font-weight: 700; }
+  .vocab-intro { color: var(--ink-soft); margin-bottom: 26px; max-width: 60ch; font-weight: 300; }
+  .vocab-intro b { color: var(--accent); font-weight: 500; }
+  .vocab-tools { display: flex; gap: 12px; margin-bottom: 28px; flex-wrap: wrap; }
+  .vbtn { font-family: "Noto Sans KR"; font-size: .82rem; font-weight: 500; cursor: pointer; background: var(--paper); border: 1px solid var(--line); color: var(--ink); padding: 9px 18px; border-radius: 30px; transition: all .25s; }
+  .vbtn:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+  .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; perspective: 1600px; }
+  .card { position: relative; height: 250px; cursor: pointer; }
+  .card-inner { position: absolute; inset: 0; transition: transform .7s cubic-bezier(.4,.2,.2,1); transform-style: preserve-3d; }
+  .card:hover .card-inner, .card:focus .card-inner, .card.flipped .card-inner { transform: rotateY(180deg); }
+  .face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; border: 1px solid var(--line); overflow: hidden; }
+  .face-front { background: var(--paper); }
+  .face-front::after { content: ""; position: absolute; right: -30px; bottom: -30px; width: 120px; height: 120px; background: radial-gradient(circle, color-mix(in srgb, var(--accent-2) 18%, transparent), transparent 70%); border-radius: 50%; }
+  .pos { align-self: flex-start; font-size: .66rem; letter-spacing: 1px; text-transform: uppercase; font-weight: 700; color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); padding: 4px 11px; border-radius: 20px; margin-bottom: auto; }
+  .word { font-family: "Fraunces", serif; font-weight: 600; font-size: 1.8rem; letter-spacing: -.5px; word-break: break-word; }
+  .word-sub { color: var(--ink-soft); font-size: .82rem; margin-top: 8px; font-weight: 300; }
+  .flip-hint { position: absolute; top: 18px; right: 18px; font-size: .7rem; color: var(--ink-soft); opacity: .55; }
+  .face-back { background: var(--card-back); color: #ece6db; transform: rotateY(180deg); border-color: transparent; justify-content: center; }
+  .face-back .def { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 1.2rem; line-height: 1.5; margin-bottom: 16px; color: #fff; }
+  .face-back .syn-label { font-size: .66rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent-2); margin-bottom: 8px; }
+  .face-back .syns { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+  .face-back .syns span { font-family: "Newsreader", serif; font-style: italic; font-size: .9rem; background: rgba(255,255,255,.08); padding: 3px 10px; border-radius: 12px; color: #e6d9c4; }
+  .face-back .src { font-size: .73rem; color: #9a9082; line-height: 1.5; border-top: 1px solid rgba(255,255,255,.1); padding-top: 12px; font-style: italic; }
+  footer { margin-top: 80px; padding: 56px clamp(16px,5vw,40px); border-top: 1px solid var(--line); text-align: center; color: var(--ink-soft); }
+  footer .f-brand { font-family: "Fraunces", serif; font-size: 1.3rem; color: var(--ink); margin-bottom: 10px; }
+  footer .f-brand b { color: var(--accent); }
+  footer .f-meta { font-size: .82rem; line-height: 1.8; }
+  @keyframes pulse { 0%,100%{ transform: scale(1); opacity: 1; } 50%{ transform: scale(1.5); opacity: .5; } }
+  @keyframes cue { 0%{ transform: scaleY(0); transform-origin: top; } 50%{ transform: scaleY(1); transform-origin: top; } 51%{ transform-origin: bottom; } 100%{ transform: scaleY(0); transform-origin: bottom; } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
+  @media (max-width: 520px) { .card { height: auto; min-height: 250px; } }
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="topbar" id="topbar">
+  <div class="brand"><b>Morning</b> Brief</div>
+  <button class="theme-toggle" id="themeToggle" aria-label="테마 전환" title="다크/라이트 전환">◐</button>
+</header>
+
+<section class="hero">
+  <div class="hero-kicker">Daily News &amp; Vocabulary Digest</div>
+  <div class="hero-date"><span class="dot"></span><span>2026년 12월 18일 · 한국 시각 기준</span></div>
+  <h1>오늘 아침의 <span class="accent">세계</span>, 그리고 오늘의 <span class="accent">언어</span>.</h1>
+  <p class="hero-summary">트럼프 대통령이 엡스타인 파일 공개 법안에 거부권을 행사했으나 의회가 양원 초당적 표결로 즉각 번복하고, AI 규제와 아동 온라인 보호를 둘러싼 법적 공방이 미국 전역에서 격화되고 있다. 이코노미스트는 AI가 노동 시장을 재편하는 포스트워크 세계와 0°C 초전도체 개발을 집중 조명했으며, NBA는 라스베이거스·시애틀로의 역사적 확장을 다음 주 의결 예정이다.</p>
+  <div class="hero-stats">
+    <div class="stat"><div class="num" data-target="6">6</div><div class="lbl">News Outlets</div></div>
+    <div class="stat"><div class="num" data-target="27">27</div><div class="lbl">Stories</div></div>
+    <div class="stat"><div class="num" data-target="13">13</div><div class="lbl">GRE Words</div></div>
+  </div>
+  <div class="scroll-cue"><span>Scroll</span><span class="line"></span></div>
+</section>
+
+<main>
+  <section class="section">
+    <div class="section-head"><h2>오늘의 핵심</h2><span class="en">The Big Picture</span><span class="rule"></span></div>
+    <p class="big-picture reveal">미국 정치에서는 트럼프발 거버넌스 갈등이 심화되고, 기술 분야에서는 AI의 사회적 영향과 규제 문제가 전방위적으로 불거지며, 스포츠·과학·문화 전반에서 역사적 전환점들이 한꺼번에 겹치는 하루다.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>매체별 브리핑</h2><span class="en">By Outlet</span><span class="rule"></span></div>
+    <div class="outlets">
+      <article class="outlet reveal">
+        <div class="outlet-top"><div class="outlet-name">The New York Times</div><div class="outlet-tag">Headlines · World</div></div>
+        <ul class="stories">
+          <li class="story"><span class="mark">▸</span><p><b>트럼프 엡스타인 법안 거부권 → 의회 즉각 번복.</b> 트럼프가 엡스타인 파일 공개 법안에 거부권을 행사했으나 의회가 양원 초당적 표결로 즉각 번복했다. 미국 정치사상 이례적인 사건.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>루비오·밴스·머스크, G20서 러시아 라브로프와 환담 논란.</b> 미국 최고위 외교안보 인사들과 러시아 외무장관이 웃으며 대화한 사진이 외교적 논란을 일으켰다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>FDA, 다중암 혈액 조기진단 검사 승인.</b> 한 번의 혈액 검사로 여러 종류의 암을 조기 발견할 수 있는 도구가 FDA 승인을 받았다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>펑크 탄생 50주년 세계 확산 추적.</b> 1970년대 영국에서 시작된 펑크 음악이 50년간 동유럽 등 예상외 지역까지 세계 전역으로 확산된 과정을 추적했다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>필리핀 사라 두테르테 부통령 탄핵.</b> 필리핀 의회가 두테르테 대통령의 딸인 사라 두테르테 부통령을 탄핵 처리해 정치 지각변동이 일어났다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>이란, 금 밀수로 국제 제재 돌파.</b> 이란이 국제 제재를 우회하기 위해 금 밀수를 주요 외화 획득 수단으로 활용하고 있다는 조사 보도.</p></li>
+        </ul>
+      </article>
+
+      <article class="outlet reveal">
+        <div class="outlet-top"><div class="outlet-name">The Economist</div><div class="outlet-tag">World in Brief</div></div>
+        <ul class="stories">
+          <li class="story"><span class="mark">▸</span><p><b>AI와 포스트워크 세계 심층 분석.</b> 카타르와 실리콘밸리 연구를 바탕으로 AI가 완전히 대체하는 직업과 살아남는 직업을 분석하고 AI 이후 삶의 의미 문제를 제기했다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>2026 올해의 나라 발표.</b> 이코노미스트가 선정한 올해의 나라는 '고난에서 돌아온 존경받는 나라'로 묘사됐다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>0°C 초전도체 발견으로 물리학계 충격.</b> 상온에 가까운 0°C에서 작동하는 신규 초전도체가 발견돼 에너지 전송과 물리학 연구에 혁명적 영향이 예상된다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>AI 재귀적 자기개선 논쟁 가열.</b> AI가 스스로를 재귀적으로 개선하기 시작하는 시점을 두고 전문가들 사이에서 뜨거운 논쟁이 벌어지고 있다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>침팬지 전쟁과 인간 본성의 연관성.</b> 침팬지 집단 간 전쟁 연구가 인간의 폭력성과 집단 갈등의 진화적 기원에 대한 새로운 통찰을 제공하고 있다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>사이버공격 11월 7배 급증·인터넷 익명성 시대 종말.</b> 11월 사이버공격 건수가 전년 대비 7배 급증했으며 인터넷 익명성 시대가 사실상 종언을 고하고 있다는 분석.</p></li>
+        </ul>
+      </article>
+
+      <article class="outlet reveal">
+        <div class="outlet-top"><div class="outlet-name">The Wall Street Journal</div><div class="outlet-tag">Business · World</div></div>
+        <ul class="stories">
+          <li class="story"><span class="mark">▸</span><p><b>구글, FTC에 10억 달러 AI·아동보호 합의.</b> 구글이 아동 개인정보 보호법(COPPA) 관련 AI 서비스 위반 혐의로 FTC와 10억 달러 합의에 도달했다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>주들, 빅테크 AI 위험성 집단소송 제기.</b> 여러 주가 OpenAI, Anthropic, Meta, Google을 상대로 AI의 소비자 위험성 관련 집단소송을 제기했다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>우크라이나-러시아 포로 3,400명 추가 교환.</b> 우크라이나와 러시아가 포로 3,400명을 추가 교환하기로 합의했다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>일본, 외골격 로봇·AI 간병인으로 고령화 대응.</b> 일본이 고령화 위기에 대응해 웨어러블 외골격 로봇과 로봇 간병인 등 첨단 돌봄 기술을 적극 도입하고 있다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>달러, AI 주도 강세장 돌입.</b> AI 산업 호황을 배경으로 달러가 AI 주도 강세장에 진입하고 있다는 분석이 나왔다.</p></li>
+        </ul>
+      </article>
+
+      <article class="outlet reveal">
+        <div class="outlet-top"><div class="outlet-name">The Athletic</div><div class="outlet-tag">Sports</div></div>
+        <ul class="stories">
+          <li class="story"><span class="mark">▸</span><p><b>NBA 라스베이거스·시애틀 확장 다음 주 의결.</b> NBA가 라스베이거스 팀(입찰가 105억 달러)과 시애틀 소닉스 부활을 다음 주 의결할 예정이다. 2004년 이후 첫 리그 확장으로 2029-30 시즌 출범을 목표로 한다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>CFP 텍사스 테크 QB 출전 금지 혼돈.</b> 카스텔라노스가 법원 명령으로 출전 금지됐고 출전 시 몰수패를 경고받았다. 대학 스포츠의 법적 혼란을 보여주는 단면.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>버키 어빙 24세 돌연 은퇴 발표.</b> 탬파베이 버카니어스의 스타 러닝백 버키 어빙이 24세에 소셜미디어를 통해 돌연 은퇴를 선언해 충격을 줬다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>너기츠, 에런 고든 클리퍼스로 트레이드.</b> 덴버 너기츠가 2023년 우승의 주역 에런 고든을 클리퍼스로 보내고 루이 하치무라 등을 받는 대형 트레이드를 단행했다.</p></li>
+        </ul>
+      </article>
+
+      <article class="outlet reveal">
+        <div class="outlet-top"><div class="outlet-name">The New York Review of Books</div><div class="outlet-tag">Essays</div></div>
+        <ul class="stories">
+          <li class="story"><span class="mark">▸</span><p><b>마법의 역사 아카이브 특집 '또 다른 종류의 영혼들'.</b> NYRB 창간 이래 반세기 동안 다뤄온 마법, 마녀, 연금술사, 오컬트 주제를 집대성한 아카이브 특집. 로렌스 스톤, 앨리슨 루리, 에드먼드 모건, 마리나 워너 등의 분석을 망라한다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>마녀재판의 사회적 기원과 현대 마녀 신앙.</b> 16~17세기 마녀 박해가 위에서 조직된 것이 아니라 사회 하층의 갈등에서 비롯됐다는 역사학자 주장과, 1980년대 런던 교외에서 활동하는 현대 마녀들 이야기를 나란히 다룬다.</p></li>
+        </ul>
+      </article>
+
+      <article class="outlet reveal">
+        <div class="outlet-top"><div class="outlet-name">All Healthy (건강)</div><div class="outlet-tag">건강</div></div>
+        <ul class="stories">
+          <li class="story"><span class="mark">▸</span><p><b>걷기 속도가 뇌 노화의 지표.</b> 최근 연구에서 같은 나이 대비 가장 빨리 걷는 '슈퍼 무버'는 인지 장애 발생 가능성이 절반에 불과하고, 보행 속도 0.1초 차이도 수명에 영향을 줄 수 있다고 밝혀졌다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>식품 라벨 허점: '자연 성분' 표기 주의.</b> '자연 성분(natural flavors)'은 전체 포장식품의 30% 이상에 쓰이지만 미국에서 법적 정의가 없다. 1회 제공량 기준 확인, 식이섬유 늘리기, 유화제 주의가 핵심 팁이다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>허리 통증, 세계 1위 장애 원인.</b> 2023년 6억3500만 명(세계 인구의 10분의 1)이 허리 통증을 겪었으며 1990년 대비 64% 증가. 여성이 남성보다 60% 많은 건강 수명을 잃는다.</p></li>
+          <li class="story"><span class="mark">▸</span><p><b>네일샵 감염 위험 과소평가 금물.</b> 소독 불량 도구에서 E. 콜리·포도상구균이 검출될 수 있고 큐티클 제거 등으로 생긴 작은 상처로도 패혈증으로 이어질 수 있다. 방문 전 소독 방식 확인이 필요하다.</p></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>오늘의 고급 어휘</h2><span class="en">GRE &amp; Academic</span><span class="rule"></span></div>
+    <p class="vocab-intro">오늘 브리핑의 주제에서 뽑은 <b>GRE·논문 수준</b> 어휘입니다. 카드에 마우스를 올리거나 클릭하면 뜻·동의어·맥락이 나타납니다. 동의어는 그대로 GRE 동의어 연습에 쓰실 수 있습니다.</p>
+    <div class="vocab-tools">
+      <button class="vbtn" id="flipAll">전체 뒤집기</button>
+      <button class="vbtn" id="resetAll">처음으로</button>
+      <button class="vbtn" id="shuffle">섞기 🔀</button>
+    </div>
+    <div class="vocab-grid" id="vocabGrid">
+      <div class="card reveal" tabindex="0">
+        <div class="card-inner">
+          <div class="face face-front"><span class="pos">형용사</span><span class="flip-hint">hover ⟳</span><div class="word">ostensible</div><div class="word-sub">표면상의, 겉으로 드러난</div></div>
+          <div class="face face-back"><div class="def">표면상의, 겉으로 드러난</div><div class="syn-label">동의어 · Synonyms</div><div class="syns"><span>apparent</span><span>supposed</span><span>professed</span><span>superficial</span></div></div>
+        </div>
+      </div>
+
+      <div class="card reveal" tabindex="0">
+        <div class="card-inner">
+          <div class="face face-front"><span class="pos">형용사/명사</span><span class="flip-hint">hover ⟳</span><div class="word">prophylactic</div><div class="word-sub">예방적인, 예방 수단의</div></div>
+          <div class="face face-back"><div class="def">예방적인, 예방 수단의</div><div class="syn-label">동의어 · Synonyms</div><div class="syns"><span>preventive</span><span>precautionary</span><span>protective</span><span>deterrent</span></div></div>
+        </div>
+      </div>
+
+      <div class="card reveal" tabindex="0">
+        <div class="card-inner">
+          <div class="face face-front"><span class="pos">형용사</span><span class="flip-hint">hover ⟳</span><div class="word">maleficent</div><div class="word-sub">해악을 끼치는, 악의적인</div></div>
+          <div class="face face-back"><div class="def">해악을 끼치는, 악의적인</div><div class="syn-label">동의어 · Synonyms</div><div class="syns"><span>harmful</span><span>pernicious</span><span>nefarious</span><span>baleful</span></div></div>
+        </div>
+      </div>
+
+      <div class="card reveal" tabindex="0">
+        <div class="card-inner">
+          <div class="face face-front"><span class="pos">형용사</span><span class="flip-hint">hover ⟳</span><div class="word">nefarious</div><div class="word-sub">극악무도한, 사악한</div></div>
+          <div class="face face-back"><div class="def">극악무도한, 사악한</div><div class="syn-label">동의어 · Synonyms</div><div class="syns"><span>wicked</span><span>villainous</span><span>iniquitous</span><span>heinous</span></div></div>
+        </div>
+      </div>
+
+      <div class="card reveal" tabindex="0">
+        <div class="card-inner">
+          <div class="face face-front"><span class="pos">명사</span><span class="flip-hint">hover ⟳</span><div class="word">propitiation</div><div class="word-sub">달램, 화해, 진무</div></div>
+          <div class="face face-back"><div class="def">달램, 화해, 진무</div><div class="syn-label">동의어 · Synonyms</div><div class="syns"><span>appeasement</span><span>placation</span><span>conciliation</span><span>atonement</span></div></div>
+        </div>
+      </div>
+
+      <div class="card reveal" tabindex="0">
+        <div class="card-inner">
+          <div class="face face-front"><span class="pos">형용사</span><span class="flip-hint">hover ⟳</span><div class="word">epistemological</div><div class="word-sub">인식론적인</div></div>
+          <div class="face face-back"><div class="def">인식론적인</div><div class="syn-label">동의어 · Synonyms</div><div class="syns"><span>epistemic</span><span>philosophical</span><span>cognitive</span></div></div>
+        </div>
+      </div>
+
+      <div class="card reveal" tabindex="0">
+        <div class="card-inner">
+          <div class="face face-front"><span class="pos">형용사</span><span class="flip-hint">hover ⟳</span><div class="word">intrepid</div><div class="word-sub">무서움을 모르는, 담대한</div></div>
+          <div class="face face-back"><div class="def">무서움을 모르는, 담대한</div><div class="syn-label">동의어 · Synonyms</div><div class="syns"><span>dauntless</span><span>valiant</span><span>audacious</span><span>undaunted</span></div></div>
+        </div>
+      </div>
+
+      <div class="card reveal" tabindex="0">
+        <div class="card-inner">
+          <div class="face face-front"><span class="pos">형용사</span><span class="flip-hint">hover ⟳</span><div class="word">fraught</div><div class="word-sub">위험으로 가득한, 불안한</div></div>
+          <div class="face face-back"><div class="def">위험으로 가득한, 불안한</div><div class="syn-label">동의어 · Synonyms</div><div class="syns"><span>perilous</span><span>laden</span><span>tense</span><span>precarious</span></div></div>
+        </div>
+      </div>
+
+      <div class="card reveal" tabindex="0">
+        <div class="card-inner">
+          <div class="face face-front"><span class="pos">형용사</span><span class="flip-hint">hover ⟳</span><div class="word">recursive</div><div class="word-sub">재귀적인</div></div>
+          <div class="face face-back"><div class="def">재귀적인</div><div class="syn-label">동의어 · Synonyms</div><div class="syns"><span>iterative</span><span>self-referential</span><span>repetitive</span></div></div>
+        </div>
+      </div>
+
+      <div class="card reveal" tabindex="0">
+        <div class="card-inner">
+          <div class="face face-front"><span class="pos">명사</span><span class="flip-hint">hover ⟳</span><div class="word">profundity</div><div class="word-sub">심오함, 깊이</div></div>
+          <div class="face face-back"><div class="def">심오함, 깊이</div><div class="syn-label">동의어 · Synonyms</div><div class="syns"><span>depth</span><span>gravity</span><span>inscrutability</span><span>sagacity</span></div></div>
+        </div>
+      </div>
+
+      <div class="card reveal" tabindex="0">
+        <div class="card-inner">
+          <div class="face face-front"><span class="pos">형용사</span><span class="flip-hint">hover ⟳</span><div class="word">matutinal</div><div class="word-sub">아침의, 오전에 관한</div></div>
+          <div class="face face-back"><div class="def">아침의, 오전에 관한</div><div class="syn-label">동의어 · Synonyms</div><div class="syns"><span>matinal</span><span>auroral</span><span>dawning</span></div></div>
+        </div>
+      </div>
+
+      <div class="card reveal" tabindex="0">
+        <div class="card-inner">
+          <div class="face face-front"><span class="pos">형용사</span><span class="flip-hint">hover ⟳</span><div class="word">pugnacious</div><div class="word-sub">호전적인, 싸우기 좋아하는</div></div>
+          <div class="face face-back"><div class="def">호전적인, 싸우기 좋아하는</div><div class="syn-label">동의어 · Synonyms</div><div class="syns"><span>belligerent</span><span>combative</span><span>contentious</span><span>bellicose</span></div><div class="src">Word Genius</div></div>
+        </div>
+      </div>
+
+      <div class="card reveal" tabindex="0">
+        <div class="card-inner">
+          <div class="face face-front"><span class="pos">명사</span><span class="flip-hint">hover ⟳</span><div class="word">dragoman</div><div class="word-sub">통역사·안내자 (특히 아랍·터키·페르시아어권)</div></div>
+          <div class="face face-back"><div class="def">통역사·안내자 (특히 아랍·터키·페르시아어권)</div><div class="syn-label">동의어 · Synonyms</div><div class="syns"><span>interpreter</span><span>translator</span><span>guide</span><span>intermediary</span></div><div class="src">Word Daily</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="f-brand"><b>Morning</b> Brief</div>
+  <div class="f-meta">
+    뉴스 &amp; GRE 어휘 다이제스트 · 2026년 12월 18일<br />
+    출처: The New York Times · The Economist · The Wall Street Journal · The Athletic · The New York Review of Books · All Healthy (건강)<br />
+    GRE Verbal 송종옥
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add("js");
+  var reveals = [].slice.call(document.querySelectorAll(".reveal"));
+  function showAll() { reveals.forEach(function (el) { el.classList.add("in"); }); }
+  if (!("IntersectionObserver" in window)) {
+    showAll();
+  } else {
+    try {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach(function (el) { io.observe(el); });
+    } catch (err) { showAll(); }
+  }
+  setTimeout(showAll, 1500);
+  try {
+    var saved = localStorage.getItem("mb-theme");
+    if (saved) root.setAttribute("data-theme", saved);
+  } catch (e) {}
+  var tgl = document.getElementById("themeToggle");
+  if (tgl) tgl.addEventListener("click", function () {
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("mb-theme", next); } catch (e) {}
+  });
+  var progress = document.getElementById("progress");
+  var topbar = document.getElementById("topbar");
+  window.addEventListener("scroll", function () {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var sc = max > 0 ? h.scrollTop / max : 0;
+    if (progress) progress.style.width = (sc * 100) + "%";
+    if (topbar) topbar.classList.toggle("scrolled", h.scrollTop > 40);
+  }, { passive: true });
+  try {
+    var nums = [].slice.call(document.querySelectorAll(".stat .num[data-target]"));
+    nums.forEach(function (el) {
+      var target = parseInt(el.getAttribute("data-target"), 10) || 0;
+      var n = 0, step = Math.max(1, Math.round(target / 30));
+      el.textContent = "0";
+      var t = setInterval(function () {
+        n += step;
+        if (n >= target) { n = target; clearInterval(t); }
+        el.textContent = String(n);
+      }, 28);
+    });
+  } catch (e) {}
+  var cards = [].slice.call(document.querySelectorAll(".card"));
+  cards.forEach(function (c) {
+    c.addEventListener("click", function () { c.classList.toggle("flipped"); });
+  });
+  var flipAll = document.getElementById("flipAll");
+  var resetAll = document.getElementById("resetAll");
+  var shuffle = document.getElementById("shuffle");
+  if (flipAll) flipAll.addEventListener("click", function () { cards.forEach(function (c) { c.classList.add("flipped"); }); });
+  if (resetAll) resetAll.addEventListener("click", function () { cards.forEach(function (c) { c.classList.remove("flipped"); }); });
+  if (shuffle) shuffle.addEventListener("click", function () {
+    var grid = document.getElementById("vocabGrid");
+    if (!grid) return;
+    var items = [].slice.call(grid.children);
+    for (var i = items.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      grid.insertBefore(items[j], items[i].nextSibling);
+      items = [].slice.call(grid.children);
+    }
+  });
+})();
+</script>
+</body>
+</html>
